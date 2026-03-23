@@ -1,1 +1,1 @@
-print("this is the brain for mygpt")
+print("this is the brain for gogpt")
