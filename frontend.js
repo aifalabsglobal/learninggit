@@ -1,0 +1,1 @@
+console.log("Hi i take instructions from index.html")
